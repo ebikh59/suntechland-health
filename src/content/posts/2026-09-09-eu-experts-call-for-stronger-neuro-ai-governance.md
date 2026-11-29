@@ -1,6 +1,6 @@
 ---
 title: "EU experts call for stronger neuro-AI governance"
-excerpt: "## What happened
+excerpt: "EU experts urge stronger governance for neuro-AI systems, citing privacy, safety, and ethical concerns, particularly in healthcare applications."
 On 10 September 2026 the European Group on Ethics in Science and New Technologies (EGE) released a public statement urging the European Union to adopt a stronger governance framework for what it terms..."
 date: 2026-09-09
 category: ai-healthcare
