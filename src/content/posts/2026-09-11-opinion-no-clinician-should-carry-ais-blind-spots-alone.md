@@ -1,6 +1,6 @@
 ---
 title: "Opinion: No clinician should carry AI’s blind spots alone"
-excerpt: "## What happened
+excerpt: "RACP warns clinicians are increasingly relying on AI tools without sufficient organizational safeguards, jeopardizing patient safety. Robust governance is crucial."
 The Royal Australasian College of Physicians (RACP) has publicly highlighted a growing concern in Australian health services: clinicians are increasingly expected to rely on artificial intelligence (A..."
 date: 2026-09-11
 category: ai-healthcare
