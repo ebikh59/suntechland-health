@@ -1,7 +1,6 @@
 ---
 title: "Victorian health services face cybersecurity incidents"
-excerpt: "## What happened
-On 16 December 2026 Pulse+IT reported that two major Victorian health providers were dealing with separate cybersecurity events"
+excerpt: "On 16 December 2026 Pulse+IT reported that two major Victorian health providers were dealing with separate cybersecurity events."
 date: 2026-12-15
 category: attacks-breaches
 severity: High

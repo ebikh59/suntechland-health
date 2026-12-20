@@ -1,8 +1,6 @@
 ---
 title: "Report suggests tailored regulation needed"
-excerpt: "## What happened
-
-In December 2026 the World Health Organization (WHO) Europe released a report highlighting that existing medical‑device regulations are poorly suited to the fast‑moving landscape of digital mental‑he..."
+excerpt: "In December 2026 the World Health Organization (WHO) Europe released a report highlighting that existing medical‑device regulations are poorly suited to the fast‑moving landscape of digital mental‑health..."
 date: 2026-12-16
 category: ai-healthcare
 severity: Medium

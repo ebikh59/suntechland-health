@@ -1,7 +1,6 @@
 ---
 title: "NZ 2026 Year in Review: Rebuilding infrastructure and trust"
-excerpt: "## What happened
-In 2026 New Zealand’s digital health sector entered the year under a cloud of mistrust"
+excerpt: "In 2026 New Zealand’s digital health sector entered the year under a cloud of mistrust."
 date: 2026-12-13
 category: attacks-breaches
 severity: High

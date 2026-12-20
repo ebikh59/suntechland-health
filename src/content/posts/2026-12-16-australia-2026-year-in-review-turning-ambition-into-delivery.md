@@ -1,7 +1,6 @@
 ---
 title: "Australia 2026 Year in Review: Turning ambition into delivery"
-excerpt: "## What happened
-In December 2026 Pulse+IT published a year‑in‑review of Australian digital health"
+excerpt: "In December 2026 Pulse+IT published a year‑in‑review of Australian digital health."
 date: 2026-12-16
 category: ai-healthcare
 severity: High

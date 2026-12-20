@@ -1,7 +1,6 @@
 ---
 title: "HIMAA calls for AI governance safeguards"
-excerpt: "## What happened
-On 15 December 2026 the Health Information Management Association of Australia (HIMAA) publicly urged the Australian Commission on Safety and Quality in Health Care (ACSQHC) to embed health‑informatio..."
+excerpt: "On 15 December 2026 the Health Information Management Association of Australia (HIMAA) publicly urged the Australian Commission on Safety and Quality in Health Care (ACSQHC) to embed health‑information governance..."
 date: 2026-12-15
 category: ai-healthcare
 severity: High

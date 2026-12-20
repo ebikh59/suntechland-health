@@ -1,7 +1,6 @@
 ---
 title: "NZ 2026 Year in Review: Rebuilding infrastructure and trust"
-excerpt: "## What happened
-In late December 2025 the New Zealand health system was jolted by a major cyber‑incident involving the private patient‑portal provider Manage My Health"
+excerpt: "In late December 2025 the New Zealand health system was jolted by a major cyber‑incident involving the private patient‑portal provider Manage My Health."
 date: 2026-12-16
 category: attacks-breaches
 severity: High

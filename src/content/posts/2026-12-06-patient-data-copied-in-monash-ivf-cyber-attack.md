@@ -1,7 +1,6 @@
 ---
 title: "Patient data copied in Monash IVF cyber attack"
 excerpt: "Monash IVF confirms patient health and treatment data was copied in a December cyber attack involving credential theft and website vulnerabilities."
-Monash IVF Group confirmed that an unauthorised party accessed and copied sensitive patient health and treatment information from its IT environment"
 date: 2026-12-06
 category: attacks-breaches
 severity: High

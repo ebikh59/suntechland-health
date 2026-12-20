@@ -1,7 +1,6 @@
 ---
 title: "EU Council backs simpler rules"
-excerpt: "## What happened
-On 8 December 2026 the European Union (EU) Council reached a unanimous negotiating position on a package of reforms to the EU Medical Device Regulation (MDR) and the In‑Vitro Diagnostic Regulation (IVDR)"
+excerpt: "On 8 December 2026 the European Union (EU) Council reached a unanimous negotiating position on a package of reforms to the EU Medical Device Regulation (MDR) and the In‑Vitro Diagnostic Regulation (IVDR)."
 date: 2026-12-16
 category: health-it-security
 severity: High

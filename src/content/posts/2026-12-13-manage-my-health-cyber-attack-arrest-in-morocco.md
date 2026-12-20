@@ -1,7 +1,6 @@
 ---
 title: "Manage My Health cyber attack arrest in Morocco"
-excerpt: "## What happened
-On 14 December 2026 Pulse+IT reported that Moroccan authorities have arrested an individual suspected of running the ransomware group behind the **December 2025 Manage My Health (MMH) cyber‑attack**"
+excerpt: "On 14 December 2026 Pulse+IT reported that Moroccan authorities have arrested an individual suspected of running the ransomware group behind the December 2025 Manage My Health (MMH) cyber‑attack."
 date: 2026-12-13
 category: attacks-breaches
 severity: High

@@ -1,7 +1,6 @@
 ---
 title: "Albanese calls for global response to wave of AI-fuelled hacks"
 excerpt: "Australian PM Albanese urges global action against AI-driven cyberattacks impacting major retailers, postal services, and healthcare providers."
-Prime Minister Anthony Albanese has publicly urged a coordinated global response to a surge of cyber‑incidents that appear to be leveraging artificial intelligence (AI) tools"
 date: 2026-12-10
 category: attacks-breaches
 severity: High
