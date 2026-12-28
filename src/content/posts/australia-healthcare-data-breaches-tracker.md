@@ -1,7 +1,7 @@
 ---
 title: "Australian Healthcare Data Breaches — Live Tracker (OAIC NDB)"
-excerpt: "Track Australian healthcare data breaches in real-time. Health service providers top OAIC notifiable data breach reports, threatening patient privacy."
-date: 2026-12-27
+excerpt: "Health service providers remain the top sector for notifiable data breaches in Australia. Latest OAIC figures, updated automatically."
+date: 2026-12-28
 category: attacks-breaches
 severity: High
 tags: [automated, healthcare-security, australia, ndb, tracker]
